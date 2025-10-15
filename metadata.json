@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Crypto Trading Bot",
+  "description": "An AI-powered crypto trading bot simulator that uses Gemini to analyze market data and make trading decisions. It visualizes portfolio performance and bot activity in real-time.",
+  "requestFramePermissions": []
+}
